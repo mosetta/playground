@@ -1,0 +1,36 @@
+name: Publish playground
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        type: choice
+        required: true
+        options: [stage-cf, stage-vps]
+      site:
+        description: Dedicated site (playground or playground-<suffix>)
+        type: string
+        default: playground
+        required: true
+
+permissions:
+  contents: read
+
+concurrency: playground-${{ inputs.target }}-${{ inputs.site }}
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    environment: ${{ inputs.target }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/check
+      - name: Publish the example pages and prefabs with MCP
+        run: pnpm stage "$TARGET" "$SITE"
+        env:
+          TARGET: ${{ inputs.target }}
+          SITE: ${{ inputs.site }}
+          MOSETTA_TOKEN: ${{ secrets.MOSETTA_TOKEN }}

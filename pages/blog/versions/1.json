@@ -1,0 +1,102 @@
+{
+  "id": "blog",
+  "reference": "@mosetta/editor@0.0.122/page",
+  "pattern": "/blog",
+  "fallback": "@mosetta/editor@0.0.122/hostFallback",
+  "ssr": true,
+  "settings": {
+    "versions": {
+      "shared": {
+        "react": {
+          "singleton": true
+        },
+        "react-dom": {
+          "singleton": true
+        },
+        "scheduler": {
+          "singleton": true
+        },
+        "@mosetta/di": {
+          "singleton": true
+        },
+        "@mosetta/runtime": {
+          "singleton": true
+        }
+      }
+    }
+  },
+  "children": [
+    {
+      "id": "site",
+      "reference": "playground@live/theme/prefab",
+      "children": [
+        {
+          "id": "blog-frame",
+          "reference": "playground@live/blogLayout/prefab",
+          "children": [
+            {
+              "id": "blog-title",
+              "reference": "@mosetta/ui-kit-react@0.0.15/heading",
+              "children": [],
+              "settings": {
+                "text": "Blog",
+                "level": 1
+              }
+            },
+            {
+              "id": "blog-categories",
+              "reference": "@mosetta/blog-kit@0.0.13/categories",
+              "settings": {},
+              "children": [
+                {
+                  "id": "cat-all",
+                  "reference": "@mosetta/blog-kit@0.0.13/category",
+                  "settings": {
+                    "label": "All articles",
+                    "key": ""
+                  },
+                  "children": []
+                },
+                {
+                  "id": "cat-grammar",
+                  "reference": "@mosetta/blog-kit@0.0.13/category",
+                  "settings": {
+                    "label": "Grammar",
+                    "key": "grammar"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "cat-tips",
+                  "reference": "@mosetta/blog-kit@0.0.13/category",
+                  "settings": {
+                    "label": "Tips",
+                    "key": "tips"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "blog-list",
+              "reference": "@mosetta/blog-kit@0.0.13/articleList",
+              "children": [],
+              "settings": {
+                "prefix": "/blog/",
+                "limit": 50,
+                "readMore": "Read more →",
+                "showDate": true,
+                "coverBackdrop": true,
+                "filterByCategory": true
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Blog",
+    "description": "Articles of the playground: a place to try the blog blocks."
+  }
+}

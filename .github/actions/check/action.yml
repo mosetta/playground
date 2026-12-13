@@ -1,0 +1,14 @@
+name: Check palette
+description: Install the pinned toolchain and verify the npm-only build
+runs:
+  using: composite
+  steps:
+    - uses: pnpm/action-setup@v6
+    - uses: actions/setup-node@v7
+      with:
+        node-version: 24
+        cache: pnpm
+    - run: pnpm install --frozen-lockfile
+      shell: bash
+    - run: pnpm test
+      shell: bash

@@ -1,0 +1,50 @@
+{
+  "id": "workbenchTelemetryCatalog",
+  "reference": "@mosetta/editor@0.0.122/page",
+  "pattern": "/workbench/telemetry/catalog",
+  "fallback": "@mosetta/editor@0.0.122/hostFallback",
+  "settings": {
+    "versions": {
+      "shared": {
+        "react": {
+          "singleton": true
+        },
+        "react-dom": {
+          "singleton": true
+        },
+        "scheduler": {
+          "singleton": true
+        },
+        "@mosetta/di": {
+          "singleton": true
+        },
+        "@mosetta/runtime": {
+          "singleton": true
+        }
+      }
+    }
+  },
+  "children": [
+    {
+      "id": "platform-workbench",
+      "reference": "@mosetta/editor@live/workbench/prefab",
+      "children": [
+        {
+          "id": "telemetry-query-bar",
+          "reference": "@mosetta/editor@0.0.122/telemetryQueryBar",
+          "settings": {
+            "activeTab": "catalog",
+            "showNav": true
+          },
+          "children": []
+        },
+        {
+          "id": "telemetry-catalog",
+          "reference": "@mosetta/editor@0.0.122/telemetryCatalog",
+          "settings": {},
+          "children": []
+        }
+      ]
+    }
+  ]
+}

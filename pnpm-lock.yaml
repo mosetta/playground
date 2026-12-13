@@ -1,0 +1,1373 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+overrides:
+  react: 19.2.0
+  react-dom: 19.2.0
+  scheduler: 0.27.0
+
+importers:
+
+  .:
+    dependencies:
+      '@mosetta/blog-kit':
+        specifier: 0.0.13
+        version: 0.0.13
+      '@mosetta/editor':
+        specifier: 0.0.122
+        version: 0.0.122
+      '@mosetta/framework':
+        specifier: 0.0.59
+        version: 0.0.59
+      '@mosetta/i18n-kit':
+        specifier: 0.0.18
+        version: 0.0.18
+      '@mosetta/react':
+        specifier: 0.0.59
+        version: 0.0.59
+      '@mosetta/ui-kit-react':
+        specifier: 0.0.15
+        version: 0.0.15(react-dom@19.2.0(react@19.2.0))
+      react:
+        specifier: 19.2.0
+        version: 19.2.0
+      react-dom:
+        specifier: 19.2.0
+        version: 19.2.0(react@19.2.0)
+    devDependencies:
+      '@mosetta/cli':
+        specifier: 0.0.60-stage.20261213180041
+        version: 0.0.60-stage.20261213180041(zod@3.25.76)
+      '@types/node':
+        specifier: 26.6.10
+        version: 26.6.10
+      '@types/react':
+        specifier: 19.2.17
+        version: 19.2.17
+      '@types/react-dom':
+        specifier: 19.2.3
+        version: 19.2.3(@types/react@19.2.17)
+      oxlint:
+        specifier: 1.95.0
+        version: 1.95.0
+      typescript:
+        specifier: 5.9.3
+        version: 5.9.3
+
+packages:
+
+  '@ai-sdk/anthropic@4.0.108':
+    resolution: {integrity: sha512-v31c9j/7A0Z+CTeqgi6TGEWimBAh7a/tHQQCa0z0oIZP6UyGQN7GR3RqzGOVs+pGwwkXz5uSakbEK6Rht2m5pw==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      zod: ^3.25.76 || ^4.1.8
+
+  '@ai-sdk/gateway@4.0.157':
+    resolution: {integrity: sha512-2JL4w9I8pSoIONA9LJDdga+L57ousY2PxJrf+Qx2w4AEjYGynYjUTXNDLFvtmgYx9nfKx+8hQug8Z0YBeP+3yg==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      zod: ^3.25.76 || ^4.1.8
+
+  '@ai-sdk/openai@4.0.123':
+    resolution: {integrity: sha512-6BazIkzKXr48DtdYKIBfYnyg5ecW77fkIZGJNC/wvVBx7LsELMXgvvWW2C0/kAjh+441g6osdDANpKQ4LKZxaw==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      zod: ^3.25.76 || ^4.1.8
+
+  '@ai-sdk/provider-utils@5.0.83':
+    resolution: {integrity: sha512-5lInsmNnh64eKi2L3fQjPy5VnV2y69lwyGnZ3vfz82Tlkgy8pWsvYueUrSJGxi8gXOM67jB9tN7LtDjjEFsNLQ==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      zod: ^3.25.76 || ^4.1.8
+
+  '@ai-sdk/provider-utils@5.0.85':
+    resolution: {integrity: sha512-kpqFmdbhtslrRKbEvX/FuazM/4ZWGweHRczGsz+NTk3lXfqfjLBRrEdyOn+kZV5Lr6RTkfZqH0C5ny/CTFwq+Q==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      zod: ^3.25.76 || ^4.1.8
+
+  '@ai-sdk/provider@4.0.39':
+    resolution: {integrity: sha512-jRvAhvW23+TeMGVCME2WGejP/TjzyDg7TplUep3t8HcEYnC2/8zqhCy9RRrjjVs1ljcygABZ8pQ21MbCRdF01w==}
+    engines: {node: '>=22'}
+
+  '@esbuild/aix-ppc64@0.24.2':
+    resolution: {integrity: sha512-thpVCb/rhxE/BnMLQ7GReQLLN8q9qbHmI55F4489/ByVg2aQaQ6kbcLb6FHkocZzQhxc4gx0sCk0tJkKBFzDhA==}
+    engines: {node: '>=18'}
+    cpu: [ppc64]
+    os: [aix]
+
+  '@esbuild/android-arm64@0.24.2':
+    resolution: {integrity: sha512-cNLgeqCqV8WxfcTIOeL4OAtSmL8JjcN6m09XIgro1Wi7cF4t/THaWEa7eL5CMoMBdjoHOTh/vwTO/o2TRXIyzg==}
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [android]
+
+  '@esbuild/android-arm@0.24.2':
+    resolution: {integrity: sha512-tmwl4hJkCfNHwFB3nBa8z1Uy3ypZpxqxfTQOcHX+xRByyYgunVbZ9MzUUfb0RxaHIMnbHagwAxuTL+tnNM+1/Q==}
+    engines: {node: '>=18'}
+    cpu: [arm]
+    os: [android]
+
+  '@esbuild/android-x64@0.24.2':
+    resolution: {integrity: sha512-B6Q0YQDqMx9D7rvIcsXfmJfvUYLoP722bgfBlO5cGvNVb5V/+Y7nhBE3mHV9OpxBf4eAS2S68KZztiPaWq4XYw==}
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [android]
+
+  '@esbuild/darwin-arm64@0.24.2':
+    resolution: {integrity: sha512-kj3AnYWc+CekmZnS5IPu9D+HWtUI49hbnyqk0FLEJDbzCIQt7hg7ucF1SQAilhtYpIujfaHr6O0UHlzzSPdOeA==}
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@esbuild/darwin-x64@0.24.2':
+    resolution: {integrity: sha512-WeSrmwwHaPkNR5H3yYfowhZcbriGqooyu3zI/3GGpF8AyUdsrrP0X6KumITGA9WOyiJavnGZUwPGvxvwfWPHIA==}
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [darwin]
+
+  '@esbuild/freebsd-arm64@0.24.2':
+    resolution: {integrity: sha512-UN8HXjtJ0k/Mj6a9+5u6+2eZ2ERD7Edt1Q9IZiB5UZAIdPnVKDoG7mdTVGhHJIeEml60JteamR3qhsr1r8gXvg==}
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [freebsd]
+
+  '@esbuild/freebsd-x64@0.24.2':
+    resolution: {integrity: sha512-TvW7wE/89PYW+IevEJXZ5sF6gJRDY/14hyIGFXdIucxCsbRmLUcjseQu1SyTko+2idmCw94TgyaEZi9HUSOe3Q==}
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [freebsd]
+
+  '@esbuild/linux-arm64@0.24.2':
+    resolution: {integrity: sha512-7HnAD6074BW43YvvUmE/35Id9/NB7BeX5EoNkK9obndmZBUk8xmJJeU7DwmUeN7tkysslb2eSl6CTrYz6oEMQg==}
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [linux]
+
+  '@esbuild/linux-arm@0.24.2':
+    resolution: {integrity: sha512-n0WRM/gWIdU29J57hJyUdIsk0WarGd6To0s+Y+LwvlC55wt+GT/OgkwoXCXvIue1i1sSNWblHEig00GBWiJgfA==}
+    engines: {node: '>=18'}
+    cpu: [arm]
+    os: [linux]
+
+  '@esbuild/linux-ia32@0.24.2':
+    resolution: {integrity: sha512-sfv0tGPQhcZOgTKO3oBE9xpHuUqguHvSo4jl+wjnKwFpapx+vUDcawbwPNuBIAYdRAvIDBfZVvXprIj3HA+Ugw==}
+    engines: {node: '>=18'}
+    cpu: [ia32]
+    os: [linux]
+
+  '@esbuild/linux-loong64@0.24.2':
+    resolution: {integrity: sha512-CN9AZr8kEndGooS35ntToZLTQLHEjtVB5n7dl8ZcTZMonJ7CCfStrYhrzF97eAecqVbVJ7APOEe18RPI4KLhwQ==}
+    engines: {node: '>=18'}
+    cpu: [loong64]
+    os: [linux]
+
+  '@esbuild/linux-mips64el@0.24.2':
+    resolution: {integrity: sha512-iMkk7qr/wl3exJATwkISxI7kTcmHKE+BlymIAbHO8xanq/TjHaaVThFF6ipWzPHryoFsesNQJPE/3wFJw4+huw==}
+    engines: {node: '>=18'}
+    cpu: [mips64el]
+    os: [linux]
+
+  '@esbuild/linux-ppc64@0.24.2':
+    resolution: {integrity: sha512-shsVrgCZ57Vr2L8mm39kO5PPIb+843FStGt7sGGoqiiWYconSxwTiuswC1VJZLCjNiMLAMh34jg4VSEQb+iEbw==}
+    engines: {node: '>=18'}
+    cpu: [ppc64]
+    os: [linux]
+
+  '@esbuild/linux-riscv64@0.24.2':
+    resolution: {integrity: sha512-4eSFWnU9Hhd68fW16GD0TINewo1L6dRrB+oLNNbYyMUAeOD2yCK5KXGK1GH4qD/kT+bTEXjsyTCiJGHPZ3eM9Q==}
+    engines: {node: '>=18'}
+    cpu: [riscv64]
+    os: [linux]
+
+  '@esbuild/linux-s390x@0.24.2':
+    resolution: {integrity: sha512-S0Bh0A53b0YHL2XEXC20bHLuGMOhFDO6GN4b3YjRLK//Ep3ql3erpNcPlEFed93hsQAjAQDNsvcK+hV90FubSw==}
+    engines: {node: '>=18'}
+    cpu: [s390x]
+    os: [linux]
+
+  '@esbuild/linux-x64@0.24.2':
+    resolution: {integrity: sha512-8Qi4nQcCTbLnK9WoMjdC9NiTG6/E38RNICU6sUNqK0QFxCYgoARqVqxdFmWkdonVsvGqWhmm7MO0jyTqLqwj0Q==}
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [linux]
+
+  '@esbuild/netbsd-arm64@0.24.2':
+    resolution: {integrity: sha512-wuLK/VztRRpMt9zyHSazyCVdCXlpHkKm34WUyinD2lzK07FAHTq0KQvZZlXikNWkDGoT6x3TD51jKQ7gMVpopw==}
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [netbsd]
+
+  '@esbuild/netbsd-x64@0.24.2':
+    resolution: {integrity: sha512-VefFaQUc4FMmJuAxmIHgUmfNiLXY438XrL4GDNV1Y1H/RW3qow68xTwjZKfj/+Plp9NANmzbH5R40Meudu8mmw==}
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [netbsd]
+
+  '@esbuild/openbsd-arm64@0.24.2':
+    resolution: {integrity: sha512-YQbi46SBct6iKnszhSvdluqDmxCJA+Pu280Av9WICNwQmMxV7nLRHZfjQzwbPs3jeWnuAhE9Jy0NrnJ12Oz+0A==}
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [openbsd]
+
+  '@esbuild/openbsd-x64@0.24.2':
+    resolution: {integrity: sha512-+iDS6zpNM6EnJyWv0bMGLWSWeXGN/HTaF/LXHXHwejGsVi+ooqDfMCCTerNFxEkM3wYVcExkeGXNqshc9iMaOA==}
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [openbsd]
+
+  '@esbuild/sunos-x64@0.24.2':
+    resolution: {integrity: sha512-hTdsW27jcktEvpwNHJU4ZwWFGkz2zRJUz8pvddmXPtXDzVKTTINmlmga3ZzwcuMpUvLw7JkLy9QLKyGpD2Yxig==}
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [sunos]
+
+  '@esbuild/win32-arm64@0.24.2':
+    resolution: {integrity: sha512-LihEQ2BBKVFLOC9ZItT9iFprsE9tqjDjnbulhHoFxYQtQfai7qfluVODIYxt1PgdoyQkz23+01rzwNwYfutxUQ==}
+    engines: {node: '>=18'}
+    cpu: [arm64]
+    os: [win32]
+
+  '@esbuild/win32-ia32@0.24.2':
+    resolution: {integrity: sha512-q+iGUwfs8tncmFC9pcnD5IvRHAzmbwQ3GPS5/ceCyHdjXubwQWI12MKWSNSMYLJMq23/IUCvJMS76PDqXe1fxA==}
+    engines: {node: '>=18'}
+    cpu: [ia32]
+    os: [win32]
+
+  '@esbuild/win32-x64@0.24.2':
+    resolution: {integrity: sha512-7VTgWzgMGvup6aSqDPLiW5zHaxYJGTO4OokMjIlrCtf+VpEL+cXKtCvg723iguPYI5oaUNdS+/V7OU2gvXVWEg==}
+    engines: {node: '>=18'}
+    cpu: [x64]
+    os: [win32]
+
+  '@jridgewell/resolve-uri@3.1.3':
+    resolution: {integrity: sha512-lhTtjtoEArWBjismtfS761S9Hlyn+nIZqOZVYoZ1Xn82PMNMVnk+jj/NhC4fAXGTs7ydONcJiR5vyQBTMDu27g==}
+    engines: {node: '>=6.0.0'}
+
+  '@jridgewell/sourcemap-codec@1.6.0':
+    resolution: {integrity: sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw==}
+
+  '@jridgewell/trace-mapping@0.3.31':
+    resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
+
+  '@mosetta/blog-kit@0.0.13':
+    resolution: {integrity: sha512-v6U7eFPDQJlBy+PqTDLvulDVep0B68B3PmYBgSEiNRLkZKiJyq9G8XKgTFD0hBe0RaCWTaqC0FQvmwQyqf2+Ew==}
+
+  '@mosetta/browser-forge@0.0.19':
+    resolution: {integrity: sha512-FkwUWE2SGssJTLQRq8fZNLwNQzLPP+oIvVA1khtZOPnwOq2FlFcSiliQQc1UWRBaItxsO6etqieaCYxi3gEmNg==}
+
+  '@mosetta/browser-forge@0.0.20-stage.20261213180041':
+    resolution: {integrity: sha512-SSn/nx7X8XYmZpupMjNLVxW0giwWk78FIYo54tpIap40bJxCNHOZn306vhErkQtXN7sKShnoZRhHl1Reu5iryw==}
+
+  '@mosetta/build@0.0.60-stage.20261213180041':
+    resolution: {integrity: sha512-g0UWG5livEL/joHK0WDmUEFif3rM6uukrtSweysRvLXL6t5CzEu8riX984t+OBOeSKW7kfg/SxgMi30KIu94Hg==}
+
+  '@mosetta/cli@0.0.60-stage.20261213180041':
+    resolution: {integrity: sha512-BHMzWi5Xa3EBKJXWVg/b0YBybj8Npd44AXOhBbA23O/3u6xEadtfP23sB3f/cTQ44lAS2EnH4AvPpHVeygT+rw==}
+    hasBin: true
+
+  '@mosetta/content@0.0.59':
+    resolution: {integrity: sha512-SjwBQPI3Qp3xCD6+zxONyGdlaIYxg1U+Hn0bCqdb5+WOiuJL46HrRlEDNMDj6mbJnpgYuLB9kqNNr0LsKD4NPg==}
+
+  '@mosetta/content@0.0.60-stage.20261213180041':
+    resolution: {integrity: sha512-O6o0737HJff3lA+IjsPGBgfl78VfSH1HSdsYWISemDztDvNwew2xkMaJ8n9vL1POOIoUt03PC+LTlORltHL21Q==}
+
+  '@mosetta/core@0.0.58':
+    resolution: {integrity: sha512-vlL8NxxhulmoJFTO/uaDgqU+5OfHtJ1kKds47k1sg0QfFTlM0BmQ2MuQd2nz3c6Pf8+atDeJQSKqYgtBZIhorg==}
+
+  '@mosetta/core@0.0.59':
+    resolution: {integrity: sha512-d45Uab/jVDrdJE+xaIDCnvjVnMih/haJx4IkAMy/JKov5KuJSgrKM4qn/fuwrD3pw7494DBwLs8D68XPQLO0uw==}
+
+  '@mosetta/core@0.0.60-stage.20261213180041':
+    resolution: {integrity: sha512-7dBsx2kFiSUWza1tzNOGVOkrN44O9whaIoScexiJ7GQFARvdq2qjvUncGo8wySHlGZEawhoIxeEc8C7by/U81w==}
+
+  '@mosetta/dev-runtime@0.0.19-stage.20261213180041':
+    resolution: {integrity: sha512-eYx+oaYYfyjntkRTguHotEhpGl8lXeSUxMXjLgmHdr25SlKmQNjMM27aT968V7KKNLbhKBYIBWpABgZDO9lW5Q==}
+
+  '@mosetta/di@0.0.59':
+    resolution: {integrity: sha512-EYw2ZAW4awciB2tuvH4LP2TluxjlVEc7PibIP192Lt+6r/efUH2NAi9C3gbiAfSehNa0snGj5eV5djdMiSpBSw==}
+
+  '@mosetta/di@0.0.60-stage.20261213180041':
+    resolution: {integrity: sha512-vII9z/rYOeYjemc+skPj4vJXtpcYHEfEN34kxxX9746FWUq5HnbL4I27SPdRSYzihfIxDSgo3uGa10kMgkCmxw==}
+
+  '@mosetta/editor@0.0.122':
+    resolution: {integrity: sha512-G9gTcckMKJD5SVr8JltragXC+pnhIhlw2Ppr3y4QjjSryiq5rsNWP8xbV4J8v7+2kINU6fVP9DRt7hs0V8GHVg==}
+
+  '@mosetta/framework@0.0.59':
+    resolution: {integrity: sha512-j2wua8aF0ZG728O1grnOkDOFII2aHe0rf2f3w4jDWGw6+fkRa6BBv/ekICnVG4BSQK2+Xd2Pd6VN3mOC4phT+w==}
+
+  '@mosetta/github@0.0.10-stage.20261213180041':
+    resolution: {integrity: sha512-Ayps2NB41xtIZaM612/ojle4QijkumFCF16Fkrm3jAVNtsAwt/OemRmRAoyDQWpjcXlYVI6CURDIGWy8SVm0Zw==}
+
+  '@mosetta/host-platform@0.0.21-stage.20261213180041':
+    resolution: {integrity: sha512-2DOPXM7JG7P7cMkqK48YkY4hVyeVDwX5Qr5V6cn+skOQld4QrTtrgOlrFP0wCdt+P4nusy8EgdnjDwe29RGwIA==}
+
+  '@mosetta/i18n-kit@0.0.18':
+    resolution: {integrity: sha512-GpcKFYXVWlNtAdBLdJibRHnen+cf+wnxrcylRBgQZzvfU6Wbabinu1hQ+5to5QMrPJ4bk287Xj/ugfqU1p2lkg==}
+
+  '@mosetta/identity@0.0.59':
+    resolution: {integrity: sha512-f5/TV7xPDBpoMex7eUMQgD2JnGPIjRWOhrEEfOaWwkgi//kJyeQrMLG3bnyo2GvgQ7zxBNa8BJKIYiEPELld2w==}
+
+  '@mosetta/identity@0.0.60-stage.20261213180041':
+    resolution: {integrity: sha512-t4UK1cB0q1YtrsLu+NglXvCnelj0sRXJtRnzEztkTEAPKGg7aRqFGXTlv8lNIy/bAvziTayT8GGfs7mJ2g3vzw==}
+
+  '@mosetta/models@0.0.11-stage.20261213180041':
+    resolution: {integrity: sha512-ivzD9YnlhzeycLPeEx8bGZSWjAjdCcWwmE24CU46O1z0WalV2piz3NUDoqbr/H//r2A2hk+LILCV0UUoNrZJ4Q==}
+
+  '@mosetta/react@0.0.59':
+    resolution: {integrity: sha512-V80yRsXhauHo4KszqEt1ZVOwI045hoX5ZtfsrDybaR0H4WZLVfXP+q5uJrQVLG8tYqIxAb73lCspM2WwcBaWWQ==}
+
+  '@mosetta/router@0.0.59':
+    resolution: {integrity: sha512-dnVbAp9b1VL8x7RItkHfro3mdS+TDJzuv4tm/cJUUk8HKk3IOdY7Afp8eJEX5Aa5zt4rvBRLMRaKImttMKovzg==}
+
+  '@mosetta/router@0.0.60-stage.20261213180041':
+    resolution: {integrity: sha512-dsADXYEwNSKZ02QVDlSXOF7ZnZYpM9INmZMGqnFkvt1raw5N2V3zfepz5Cq8Ryh2i5YjG8/kQqmvoWeccSSp6w==}
+
+  '@mosetta/runtime@0.0.59':
+    resolution: {integrity: sha512-K8vlOyrIxhTitkzle+EZ4PFmBGMmr2yYCFklgJnkhTB8CrU//bybKhAt5LBtX+Jucs3gKufj2qAXUy/86PUbEw==}
+
+  '@mosetta/runtime@0.0.60-stage.20261213180041':
+    resolution: {integrity: sha512-L0qbf2sCPDgf61hKuqStL0qYiFfnJrmYYJH0R7nlhQKqhlDLYdpEW7EllJLtrBu8KcJp459jSbv79dqwPRwJ2g==}
+
+  '@mosetta/scaffold@0.0.14-stage.20261213180041':
+    resolution: {integrity: sha512-IG+QP0zWbKOZHDc/nV7UwTzERRG2NXKwTJ/PZhIiiIvlG/S4Ru4V2zx+f56aJhIaXSXP0nyqBOulyHhsv/Cvpw==}
+
+  '@mosetta/server-action@0.0.59':
+    resolution: {integrity: sha512-K6fGRJqpSV33OR1+OMZX8HuksOLzTWykiD1MDBSh1IqEC/TtrtOvumso8I/j+lz085z2wZZn2x0NB2D5r1upYw==}
+
+  '@mosetta/server-action@0.0.60-stage.20261213180041':
+    resolution: {integrity: sha512-vISeebZuuYEcT2YNUnVQDZmWG+tCkcCtAuUcdmcyOpuuZPylvVj/8SWiuTj6BSqfAFOIca7PMWVcyeXcNe3H9Q==}
+
+  '@mosetta/server@0.0.59':
+    resolution: {integrity: sha512-wFkuHsbNHr4W8VBtlYK3DXDZ+dDiFthvU2BxzGjwXE5AnYd6Cb6DvoNuw9ynWrp5wuQmxugGVKAGp8uYnrvjGg==}
+
+  '@mosetta/server@0.0.60-stage.20261213180041':
+    resolution: {integrity: sha512-N0ExUnIhhw2jSGmiNDBZRCCCsT1Vr+IvZBqBH5E/E1pVvWrGKxsFJkFqivasGsR4+70+r585LvEqR/uWiR/E2A==}
+
+  '@mosetta/settings@0.0.59':
+    resolution: {integrity: sha512-nM4NREAObgYBVl3lICoFnI61Sz2y0k54aoYP01uQeLD7ezjJfAZ5G3fJB2YhVHH83q8kgcLA1BHTxvfL4T8kmA==}
+
+  '@mosetta/settings@0.0.60-stage.20261213180041':
+    resolution: {integrity: sha512-Sgw/1O4qWN8JCux1xbbgEGJdbnx0bN0M1WmWV4KmPePo0AlQFHJXYl/vumM8LQADRgVd2bNqtvS0RNEny5BuxQ==}
+
+  '@mosetta/stores@0.0.59':
+    resolution: {integrity: sha512-YGscwzxF0Ezi7nqgakMRr4e3ffBQ+/sSKL6Vay5/yP1+N8jrJJnoXXBB/auNYqE1/21pXk824nnhA1qFmD3UDw==}
+
+  '@mosetta/stores@0.0.60-stage.20261213180041':
+    resolution: {integrity: sha512-3xryup7kBps+RUrMsrUCWrZZku6idtKBLx4PZ4AmH4kd8PEkdk+/ie13sXz8xeaHKMLVCzCUBcDfXSU1unOMwg==}
+
+  '@mosetta/tar@0.0.58':
+    resolution: {integrity: sha512-k1MckT40VtCQU0IUA10CwQ5lNCAMYoSYUEfbARLdNJcOVWbHh4gM/F4WAqVy3KQ5lSwTXzje/Di8Uq8wW+etQg==}
+
+  '@mosetta/tar@0.0.59':
+    resolution: {integrity: sha512-dYvhuehEFzg2QrAcg6/kuTYPiUDtEgzvXf0cjeEEpewexyEizh4AzIQotA1KjdAZmY60wtLxHSmg3ocKsDgkDw==}
+
+  '@mosetta/tar@0.0.60-stage.20261213180041':
+    resolution: {integrity: sha512-0cVdT4SD6Bv3yoaocmjDmYL+W89cK1xA1xy8qbFbgpuyX5wq4g+zE38ak+xyRnzm6o4X3Ou4i4Dl95dx1F/WFA==}
+
+  '@mosetta/telemetry@0.0.13':
+    resolution: {integrity: sha512-qZ/VWSVpC6OvKNjNUvHBzFZs6wXXNZk6aePlHtI3N8c+hMLGPl7f+YOcoERTRjQvilHRLb7pVuTVPqup3oZosA==}
+
+  '@mosetta/telemetry@0.0.16-stage.20261213180041':
+    resolution: {integrity: sha512-n9aWFuTDh7jrKxXl12QoB5dOGfBSAPmdyDqo49hoIMX8Un0P1d3ojAb38t90XXQWssvPbCqT+1MQu9BHUnX63Q==}
+
+  '@mosetta/tenancy@0.0.60-stage.20261213180041':
+    resolution: {integrity: sha512-VrEzaiy8dr/cnV3VchJ8AAZaApEAlXnh8Jxvyo/4zFJtLzsykAyZV+p/jKQqzCmF/1/VvTqkdrmigbSCi6TKiw==}
+
+  '@mosetta/ui-kit-react@0.0.15':
+    resolution: {integrity: sha512-lx1eD6EbxjrVfn/fTVT2L1mwHLLnilfAPZx0lM/wTwjUOb1nJDVT9iMDxpcOuYrKQBeiycQFRPo+a12JEeF0jg==}
+
+  '@mosetta/ui@0.0.59':
+    resolution: {integrity: sha512-oxZb4u+xx9yPRFlFDAHwDDsHDRPUfBd0kyhNt1r4DOz8f9wb/eZCS8THRu8nBUTjz2iWM04GkAe0OuMu7aCV3Q==}
+
+  '@mosetta/ui@0.0.60-stage.20261213203600':
+    resolution: {integrity: sha512-d/B9YcZZewKxrONTyapiS0uyz+i+upaiwGYbLfxA9q+yaE4DJ/Kmb9750w1+Bt317J46O82/xgZBdMJ3Vc6KlA==}
+
+  '@mosetta/web-scout@0.0.10-stage.20261213180041':
+    resolution: {integrity: sha512-oFmEZrYIcrf1dyPZzCPh7ZkSma20+QPb4ISu9jSeJMPLeYqabq+eAkrj9TqwozQP0ANHcdGjG8oVLChBeBVXyw==}
+
+  '@openrouter/ai-sdk-provider@3.1.0':
+    resolution: {integrity: sha512-BQy1TA9fKrh47s9ivsO6FY5QimN7GUF0i8Qon3pkxQclEgShso0dClpcWn8OIyPLEZZPFaFKgI8TW4S/O0p0Dw==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      ai: ^7.0.0
+      zod: ^3.25.76 || ^4.1.8
+
+  '@oxlint/binding-android-arm-eabi@1.95.0':
+    resolution: {integrity: sha512-hJna6w3COWJjfMPxomjZL82klTdrITm56PEpCsfO/xMkzQw/fNtJWauQ/YEwQqVttj0L5vDIa8rCcuhfAE3L4w==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm]
+    os: [android]
+
+  '@oxlint/binding-android-arm64@1.95.0':
+    resolution: {integrity: sha512-uAIGZQ9uJVUeogeWOSboI3F7twOuM4mNuZcHXD9+LdYLcWp7J6kbtRUXJ6GVqcs5E0Cjb4emmSBK9FNrkGuhqQ==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [android]
+
+  '@oxlint/binding-darwin-arm64@1.95.0':
+    resolution: {integrity: sha512-Ogh1vfHO5vshKRop/He46r+WqC5BTqonYwhB4fp9e2gvOFvg1Xi6XsHTuM/lBSH85ZcaG+DS99EMAy9GcwDong==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@oxlint/binding-darwin-x64@1.95.0':
+    resolution: {integrity: sha512-kTrE1xfpQUBMMS50Ws6KY92N8OsJ8LE6JqxKqkHEY3KdsmguQ6kKVGSjzyt1HLwsSi0fQCvNRog8YRBBovD1AA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [darwin]
+
+  '@oxlint/binding-freebsd-x64@1.95.0':
+    resolution: {integrity: sha512-ho7E1VCInK0VnpneRaI1BEpe1ceJE8VjxP2O9THWdReV6bth1Q4+80kYVGGK47mHRyZ2NGztQZ2dWRo6j1lavA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [freebsd]
+
+  '@oxlint/binding-linux-arm-gnueabihf@1.95.0':
+    resolution: {integrity: sha512-94afnouMHcnHr/OtRh07gG5LehC9M0GjiSoik3xxTtrmq6cWxXOTAhYlBtxa67u/GlycbnHlDoGJfYlTshcr/w==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm]
+    os: [linux]
+
+  '@oxlint/binding-linux-arm-musleabihf@1.95.0':
+    resolution: {integrity: sha512-LEeclqV1/fafxPgJWN21Bri6HBBBZpEFluq/ZH7Avvu9HjJh/XOn6WwogJqX9X7pG2aITZ2nRH39+sUKEQt2WA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm]
+    os: [linux]
+
+  '@oxlint/binding-linux-arm64-gnu@1.95.0':
+    resolution: {integrity: sha512-EpXpEQKmgtkvc6RyU84LM1e3CrVDWQkgghVzf1hMGgwjBzgKAJ/QntHgnzmu5cNeLBfa7GPCY+gGXxEll8Adcg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [linux]
+
+  '@oxlint/binding-linux-arm64-musl@1.95.0':
+    resolution: {integrity: sha512-+96Md8c2BAgFp8nWHrUrpqba87DoU+HVJYIun6qA+QKFoeNd3xAWq1JYE6da4nVli9GgwRpfncfRePcgmQQaIQ==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [linux]
+
+  '@oxlint/binding-linux-ppc64-gnu@1.95.0':
+    resolution: {integrity: sha512-6yG99vsXct3Uv536w6Z1s03w2makRKnE0q3eJSmf+W/IwPmO56QLk8XUA6ebu/R5peCbJ67HmcWqACH+kg/6Bg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [ppc64]
+    os: [linux]
+
+  '@oxlint/binding-linux-riscv64-gnu@1.95.0':
+    resolution: {integrity: sha512-Eir0Z4ldh55AsQUqVDlLF4Pw3lSFXIdAl8ZNgU8tp/gTwT9JVCzWY0o3+ys9pCcpTN0vCqBwwuQfAUxzbIgvcQ==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [riscv64]
+    os: [linux]
+
+  '@oxlint/binding-linux-riscv64-musl@1.95.0':
+    resolution: {integrity: sha512-ceRx+K2WJ7C3tIv+XjZS28oAoZ7DY29ZcWChPdXG5M100phI72FRDYwGRlWZEeDfmkROnarLTMKnnrQAtsC42Q==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [riscv64]
+    os: [linux]
+
+  '@oxlint/binding-linux-s390x-gnu@1.95.0':
+    resolution: {integrity: sha512-WbD3sM08ZDk2QE6060wK/omihQKbRm+LVzKIg4W5zNTbEhYJChciqX49UZuqW59RGF+wBUxzAup7egUIESTjUA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [s390x]
+    os: [linux]
+
+  '@oxlint/binding-linux-x64-gnu@1.95.0':
+    resolution: {integrity: sha512-F4ST2ZkFIiLL9OKyRCyC0KQQpwM5WIv0GTcMiZuYVa6xSRJHR05iVRqst+arOVudEPkhP47EnbuoC9UfVCYDyg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [linux]
+
+  '@oxlint/binding-linux-x64-musl@1.95.0':
+    resolution: {integrity: sha512-hEpYDZatpuxLrWlTlkwhHZ1e8QkL02aFS55BPQX1XA9iOd+yUEADGFF1iY6z+xkw6RkpzXFrtnDFe4/JNOLSRA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [linux]
+
+  '@oxlint/binding-openharmony-arm64@1.95.0':
+    resolution: {integrity: sha512-+JwIH9/uLgQXfxBvOAKzvp616m5i0fBR5ELEBHm5D+++fStBZ+74T7YW4xBpX13zNU2blr52Swoe3GTF1JyqRg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [openharmony]
+
+  '@oxlint/binding-win32-arm64-msvc@1.95.0':
+    resolution: {integrity: sha512-pzJgcp3WkOSchukg5y5pn5mVIQ6P83RDI79YJ9gQZKed1pOgjhrmlc5AMizjuq6/P8VifhxzBsMqYI6LLjO2TA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [arm64]
+    os: [win32]
+
+  '@oxlint/binding-win32-ia32-msvc@1.95.0':
+    resolution: {integrity: sha512-54MeQvLRXkJqF1nEFs7wb73SrnurZJQy9fVK4NdEwumNKVwyUUxpGHhvfDMIY2NqJZS7kz0pY9uVty5664Gt1Q==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [ia32]
+    os: [win32]
+
+  '@oxlint/binding-win32-x64-msvc@1.95.0':
+    resolution: {integrity: sha512-I/Fn+Fed1qzb1k2uRjMe2VRtRN1+ZObyU+E76B6v/Ul3Z6JdeAW5zBHSe0n5d8a0ZyU4iorzVy0Rw9LYgo3MSQ==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    cpu: [x64]
+    os: [win32]
+
+  '@pnpm/crypto.hash@1000.1.1':
+    resolution: {integrity: sha512-lb5kwXaOXdIW/4bkLLmtM9HEVRvp2eIvp+TrdawcPoaptgA/5f0/sRG0P52BF8dFqeNDj+1tGdqH89WQEqJnxA==}
+    engines: {node: '>=18.12'}
+
+  '@pnpm/crypto.polyfill@1000.1.0':
+    resolution: {integrity: sha512-tNe7a6U4rCpxLMBaR0SIYTdjxGdL0Vwb3G1zY8++sPtHSvy7qd54u8CIB0Z+Y6t5tc9pNYMYCMwhE/wdSY7ltg==}
+    engines: {node: '>=18.12'}
+
+  '@pnpm/dependency-path@1000.0.9':
+    resolution: {integrity: sha512-0AhabApfiq3EEYeed5HKQEU3ftkrfyKTNgkMH9esGdp2yc+62Zu7eWFf8WW6IGyitDQPLWGYjSEWDC9Bvv8nPg==}
+    engines: {node: '>=18.12'}
+
+  '@pnpm/graceful-fs@1000.0.0':
+    resolution: {integrity: sha512-RvMEliAmcfd/4UoaYQ93DLQcFeqit78jhYmeJJVPxqFGmj0jEcb9Tu0eAOXr7tGP3eJHpgvPbTU4o6pZ1bJhxg==}
+    engines: {node: '>=18.12'}
+
+  '@pnpm/types@1000.6.0':
+    resolution: {integrity: sha512-6PsMNe98VKPGcg6LnXSW/LE3YfJ77nj+bPKiRjYRWAQLZ+xXjEQRaR0dAuyjCmchlv4wR/hpnMVRS21/fCod5w==}
+    engines: {node: '>=18.12'}
+
+  '@standard-schema/spec@1.1.0':
+    resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
+
+  '@types/node@26.6.10':
+    resolution: {integrity: sha512-WJuPHoGB8WNQuTksNF7SOQpnH02PXeDYz4iueWbBT6/hTWnShY5F3T/hoJA3fY9+uYReDZ7pyTKKx83jQa7aGg==}
+
+  '@types/react-dom@19.2.3':
+    resolution: {integrity: sha512-jp2L/eY6fn+KgVVQAOqYItbF0VY/YApe5Mz2F0aykSO8gx31bYCZyvSeYxCHKvzHG5eZjc+zyaS5BrBWya2+kQ==}
+    peerDependencies:
+      '@types/react': ^19.2.0
+
+  '@types/react@19.2.17':
+    resolution: {integrity: sha512-MXfmqaVPEVgkBT/aY0aGCkRWWtByiYQXo3xdQ8r5RzuFrPiRn8Gar2tQdXSUQ2GKV3bkXckek89V8wQBY2Q/Aw==}
+
+  '@vercel/oidc@3.2.0':
+    resolution: {integrity: sha512-UycprH3T6n3jH0k44NHMa7pnFHGu/N05MjojYr+Mc6I7obkoLIJujSWwin1pCvdy/eOxrI/l3uDLQsmcrOb4ug==}
+    engines: {node: '>= 20'}
+
+  '@workflow/serde@4.1.0':
+    resolution: {integrity: sha512-pav4F2BoirECWR7Nf1TKt+2eETcBj7jj4cBefQ8VXQCA6NPkaKeLfj/zMgi+3zYV5ZIBT4GuUiphsj0/b9hPQQ==}
+
+  acorn@8.19.2:
+    resolution: {integrity: sha512-UlXz1bm+5jr58+6wbIbp2doUeFW8j+aQzLQjdP5o3jymYJ4GzQcYgqEKrMXG+4GSaQ3UB6pF6TmtxQwLmLq6gA==}
+    engines: {node: '>=0.4.0'}
+    hasBin: true
+
+  ai@7.0.184:
+    resolution: {integrity: sha512-IiRPrPtvbc6xhkDCsj3xsTXrCvQWYZdHs+KXKQmvAMcQ/x62qFVD2lQE9EkZkUPxhWTzf1n70B2SUPS9qHR6lA==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      zod: ^3.25.76 || ^4.1.8
+
+  chokidar@4.0.3:
+    resolution: {integrity: sha512-Qgzu8kfBvo+cA4962jnP1KkS6Dop5NS6g7R5LFYJr4b8Ub94PPQXUksCw9PvXoeXPRRddRNC5C1JQUR2SMGtnA==}
+    engines: {node: '>= 14.16.0'}
+
+  csstype@3.2.4:
+    resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
+
+  dockview-core@7.0.4:
+    resolution: {integrity: sha512-AiIzD6ov153L/VuhqVBg5KD5oSAgJGH7L1xvzV/X+ghIEOTFfEQYEBGNd/ys+ZjQfdGRogHSeQ0v9JF/L6JrPg==}
+
+  dockview-react@7.0.4:
+    resolution: {integrity: sha512-eUhR3J3prpuFcaPJwQ4rzcRAghO3p4JVXlj5zfdQTlb3Qwa8VUpy3KvyV6BCsIjNk1toTdd8/NyADcZXMvpmtA==}
+    peerDependencies:
+      react: 19.2.0
+      react-dom: 19.2.0
+
+  dockview@7.0.4:
+    resolution: {integrity: sha512-n6n9WpYZgp/WY8SgvP4hr9qh01ZXhSGIRmlhoJXxRU3f34bwxCbFyOhBArV4W8quolX8OQe1yPfAUwUUjdnZPA==}
+
+  esbuild@0.24.2:
+    resolution: {integrity: sha512-+9egpBW8I3CD5XPe0n6BfT5fxLzxrlDzqydF3aviG+9ni1lDC/OvMHcxqEFV0+LANZG5R1bFMWfUrjVsdwxJvA==}
+    engines: {node: '>=18'}
+    hasBin: true
+
+  eventsource-parser@3.1.1:
+    resolution: {integrity: sha512-EKN1vKAMcZ8MlYMpaNuxN6R9yakzH6uajHcHVTqWJzvu5pWw9DyhbP35HH8MVBQ+dZjAfDxk+A8NiR9KWaXiyQ==}
+    engines: {node: '>=18.0.0'}
+
+  fast-sha256@1.3.0:
+    resolution: {integrity: sha512-n11RGP/lrWEFI/bWdygLxhI+pVeo1ZYIVwvvPkW7azl/rOy+F3HYRZ2K5zeE9mmkhQppyv9sQFx0JM9UabnpPQ==}
+
+  graceful-fs@4.2.12:
+    resolution: {integrity: sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw==}
+
+  jose@6.2.18:
+    resolution: {integrity: sha512-doV4thUwgkrycJH4yLeqwTGIIZphHl+pk7CPReuMIhYhncmgzdko85MaCG4YQFTxqMFr1/oEH32tZuKKovcDEg==}
+
+  json-schema@0.4.0:
+    resolution: {integrity: sha512-es94M3nTIfsEPisRafak+HDLfHXnKBhV3vU5eqPcS3flIWqcxJWgXHXiey3YrpaNsanY5ei1VoYEbOzijuq9BA==}
+
+  minipass@7.1.3:
+    resolution: {integrity: sha512-tEBHqDnIoM/1rXME1zgka9g6Q2lcoCkxHLuc7ODJ5BxbP5d4c2Z5cGgtXAku59200Cx7diuHTOYfSBD8n6mm8A==}
+    engines: {node: '>=16 || 14 >=14.17'}
+
+  nanoid@3.3.20:
+    resolution: {integrity: sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==}
+    engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
+    hasBin: true
+
+  oauth4webapi@3.8.9:
+    resolution: {integrity: sha512-gyn4jpaxyYFm1epl3mwqc1sFShLjT9eq/63JW+Nvk286Lz6FC72pVv/SyhJHxo+sQiHEcjIHs4TtFKX/+Md07A==}
+
+  oxlint@1.95.0:
+    resolution: {integrity: sha512-eNzjFjm1TU02/+ohAJjOB7aekRQgTXhOWxMGscEm8VJMokNnnix+PCZn7kqIuGIqxAoBnHxatqlN3Chz3N6PKA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    hasBin: true
+    peerDependencies:
+      oxlint-tsgolint: '>=7.0.2008'
+      vite-plus: '*'
+    peerDependenciesMeta:
+      oxlint-tsgolint:
+        optional: true
+      vite-plus:
+        optional: true
+
+  picocolors@1.1.1:
+    resolution: {integrity: sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA==}
+
+  postcss-value-parser@4.2.0:
+    resolution: {integrity: sha512-1NNCs6uurfkVbeXG4S8JFT9t19m45ICnif8zWLd5oPSZ50QnwMfK+H3jv408d4jw/7Bttv5axS5IiHoLaVNHeQ==}
+
+  postcss@8.5.35:
+    resolution: {integrity: sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==}
+    engines: {node: ^10 || ^12 || >=14}
+
+  react-dom@19.2.0:
+    resolution: {integrity: sha512-UlbRu4cAiGaIewkPyiRGJk0imDN2T3JjieT6spoL2UeSf5od4n5LB/mQ4ejmxhCFT1tYe8IvaFulzynWovsEFQ==}
+    peerDependencies:
+      react: 19.2.0
+
+  react@19.2.0:
+    resolution: {integrity: sha512-tmbWg6W31tQLeB5cdIBOicJDJRR2KzXsV7uSK9iNfLWQ5bIZfxuPEHp7M8wiHyHnn0DD1i7w3Zmin0FtkrwoCQ==}
+    engines: {node: '>=0.10.0'}
+
+  readdirp@4.1.2:
+    resolution: {integrity: sha512-GDhwkLfywWL2s6vEjyhri+eXmfH6j1L7JE27WhqLeYzoh/A3DBaYGEj2H/HFZCn/kMfim73FXxEJTw06WtxQwg==}
+    engines: {node: '>= 14.18.0'}
+
+  resolve.exports@2.0.4:
+    resolution: {integrity: sha512-zepuGL0ulf+nt+XaFrlKeaiTJeyPFPLLY62+ncq1/VTHBdt3HsfXOH60priZ6tnXQozdGcDeIF5JVTanvIcYWQ==}
+    engines: {node: '>=10'}
+
+  scheduler@0.27.0:
+    resolution: {integrity: sha512-eNv+WrVbKu1f3vbYJT/xtiF5syA5HPIMtf9IgY/nKg0sWqzAUEvqY/xm7OcZc/qafLx/iO9FgOmeSAp4v5ti/Q==}
+
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
+    engines: {node: '>=10'}
+    hasBin: true
+
+  source-map-js@1.3.0:
+    resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
+    engines: {node: '>=6.0.0'}
+
+  ssri@10.0.5:
+    resolution: {integrity: sha512-bSf16tAFkGeRlUNDjXu8FzaMQt6g2HZJrun7mtMbIPOddxt3GLMSz5VWUWcqTJUPfLEaDIepGxv+bYQW49596A==}
+    engines: {node: ^14.17.0 || ^16.13.0 || >=18.0.0}
+
+  typescript@5.9.3:
+    resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
+    engines: {node: '>=14.17'}
+    hasBin: true
+
+  undici-types@8.9.0:
+    resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
+
+  yaml@2.9.1:
+    resolution: {integrity: sha512-3NxN8+78OdzbT7C/WjGsyfPAtJaN3FNDsWxv7Y7mcDsT/oOmgW8BpyQQFFBnvZE3j9Y2Sdz1ULFLezL7Eb2yFw==}
+    engines: {node: '>= 14.6'}
+    hasBin: true
+
+  zod@3.25.76:
+    resolution: {integrity: sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==}
+
+snapshots:
+
+  '@ai-sdk/anthropic@4.0.108(zod@3.25.76)':
+    dependencies:
+      '@ai-sdk/provider': 4.0.39
+      '@ai-sdk/provider-utils': 5.0.83(zod@3.25.76)
+      zod: 3.25.76
+
+  '@ai-sdk/gateway@4.0.157(zod@3.25.76)':
+    dependencies:
+      '@ai-sdk/provider': 4.0.39
+      '@ai-sdk/provider-utils': 5.0.85(zod@3.25.76)
+      '@vercel/oidc': 3.2.0
+      zod: 3.25.76
+
+  '@ai-sdk/openai@4.0.123(zod@3.25.76)':
+    dependencies:
+      '@ai-sdk/provider': 4.0.39
+      '@ai-sdk/provider-utils': 5.0.83(zod@3.25.76)
+      zod: 3.25.76
+
+  '@ai-sdk/provider-utils@5.0.83(zod@3.25.76)':
+    dependencies:
+      '@ai-sdk/provider': 4.0.39
+      '@standard-schema/spec': 1.1.0
+      '@workflow/serde': 4.1.0
+      eventsource-parser: 3.1.1
+      zod: 3.25.76
+
+  '@ai-sdk/provider-utils@5.0.85(zod@3.25.76)':
+    dependencies:
+      '@ai-sdk/provider': 4.0.39
+      '@standard-schema/spec': 1.1.0
+      '@workflow/serde': 4.1.0
+      eventsource-parser: 3.1.1
+      zod: 3.25.76
+
+  '@ai-sdk/provider@4.0.39':
+    dependencies:
+      json-schema: 0.4.0
+
+  '@esbuild/aix-ppc64@0.24.2':
+    optional: true
+
+  '@esbuild/android-arm64@0.24.2':
+    optional: true
+
+  '@esbuild/android-arm@0.24.2':
+    optional: true
+
+  '@esbuild/android-x64@0.24.2':
+    optional: true
+
+  '@esbuild/darwin-arm64@0.24.2':
+    optional: true
+
+  '@esbuild/darwin-x64@0.24.2':
+    optional: true
+
+  '@esbuild/freebsd-arm64@0.24.2':
+    optional: true
+
+  '@esbuild/freebsd-x64@0.24.2':
+    optional: true
+
+  '@esbuild/linux-arm64@0.24.2':
+    optional: true
+
+  '@esbuild/linux-arm@0.24.2':
+    optional: true
+
+  '@esbuild/linux-ia32@0.24.2':
+    optional: true
+
+  '@esbuild/linux-loong64@0.24.2':
+    optional: true
+
+  '@esbuild/linux-mips64el@0.24.2':
+    optional: true
+
+  '@esbuild/linux-ppc64@0.24.2':
+    optional: true
+
+  '@esbuild/linux-riscv64@0.24.2':
+    optional: true
+
+  '@esbuild/linux-s390x@0.24.2':
+    optional: true
+
+  '@esbuild/linux-x64@0.24.2':
+    optional: true
+
+  '@esbuild/netbsd-arm64@0.24.2':
+    optional: true
+
+  '@esbuild/netbsd-x64@0.24.2':
+    optional: true
+
+  '@esbuild/openbsd-arm64@0.24.2':
+    optional: true
+
+  '@esbuild/openbsd-x64@0.24.2':
+    optional: true
+
+  '@esbuild/sunos-x64@0.24.2':
+    optional: true
+
+  '@esbuild/win32-arm64@0.24.2':
+    optional: true
+
+  '@esbuild/win32-ia32@0.24.2':
+    optional: true
+
+  '@esbuild/win32-x64@0.24.2':
+    optional: true
+
+  '@jridgewell/resolve-uri@3.1.3': {}
+
+  '@jridgewell/sourcemap-codec@1.6.0': {}
+
+  '@jridgewell/trace-mapping@0.3.31':
+    dependencies:
+      '@jridgewell/resolve-uri': 3.1.3
+      '@jridgewell/sourcemap-codec': 1.6.0
+
+  '@mosetta/blog-kit@0.0.13':
+    dependencies:
+      '@mosetta/core': 0.0.59
+      '@mosetta/react': 0.0.59
+      '@mosetta/settings': 0.0.59
+      '@mosetta/ui': 0.0.59
+      react: 19.2.0
+
+  '@mosetta/browser-forge@0.0.19':
+    dependencies:
+      '@mosetta/core': 0.0.58
+      '@mosetta/tar': 0.0.58
+      yaml: 2.9.1
+
+  '@mosetta/browser-forge@0.0.20-stage.20261213180041':
+    dependencies:
+      '@mosetta/core': 0.0.60-stage.20261213180041
+      '@mosetta/tar': 0.0.60-stage.20261213180041
+      yaml: 2.9.1
+
+  '@mosetta/build@0.0.60-stage.20261213180041':
+    dependencies:
+      '@mosetta/router': 0.0.60-stage.20261213180041
+      '@mosetta/runtime': 0.0.60-stage.20261213180041
+      '@mosetta/server': 0.0.60-stage.20261213180041
+      '@mosetta/server-action': 0.0.60-stage.20261213180041
+      '@mosetta/stores': 0.0.60-stage.20261213180041
+      '@mosetta/tar': 0.0.60-stage.20261213180041
+      '@pnpm/dependency-path': 1000.0.9
+      acorn: 8.19.2
+      postcss: 8.5.35
+      postcss-value-parser: 4.2.0
+      react: 19.2.0
+      react-dom: 19.2.0(react@19.2.0)
+      resolve.exports: 2.0.4
+      scheduler: 0.27.0
+      yaml: 2.9.1
+
+  '@mosetta/cli@0.0.60-stage.20261213180041(zod@3.25.76)':
+    dependencies:
+      '@mosetta/build': 0.0.60-stage.20261213180041
+      '@mosetta/dev-runtime': 0.0.19-stage.20261213180041(zod@3.25.76)
+      '@mosetta/runtime': 0.0.60-stage.20261213180041
+      '@mosetta/scaffold': 0.0.14-stage.20261213180041
+      '@mosetta/server': 0.0.60-stage.20261213180041
+      '@mosetta/settings': 0.0.60-stage.20261213180041
+      '@mosetta/stores': 0.0.60-stage.20261213180041
+      chokidar: 4.0.3
+      esbuild: 0.24.2
+    transitivePeerDependencies:
+      - zod
+
+  '@mosetta/content@0.0.59':
+    dependencies:
+      '@mosetta/core': 0.0.59
+      '@mosetta/di': 0.0.59
+      '@mosetta/server-action': 0.0.59
+      '@mosetta/stores': 0.0.59
+      fast-sha256: 1.3.0
+
+  '@mosetta/content@0.0.60-stage.20261213180041':
+    dependencies:
+      '@mosetta/core': 0.0.60-stage.20261213180041
+      '@mosetta/di': 0.0.60-stage.20261213180041
+      '@mosetta/server-action': 0.0.60-stage.20261213180041
+      '@mosetta/stores': 0.0.60-stage.20261213180041
+      fast-sha256: 1.3.0
+
+  '@mosetta/core@0.0.58': {}
+
+  '@mosetta/core@0.0.59': {}
+
+  '@mosetta/core@0.0.60-stage.20261213180041': {}
+
+  '@mosetta/dev-runtime@0.0.19-stage.20261213180041(zod@3.25.76)':
+    dependencies:
+      '@mosetta/content': 0.0.60-stage.20261213180041
+      '@mosetta/core': 0.0.60-stage.20261213180041
+      '@mosetta/host-platform': 0.0.21-stage.20261213180041(zod@3.25.76)
+      '@mosetta/scaffold': 0.0.14-stage.20261213180041
+      '@mosetta/server': 0.0.60-stage.20261213180041
+      '@mosetta/server-action': 0.0.60-stage.20261213180041
+      '@mosetta/settings': 0.0.60-stage.20261213180041
+      '@mosetta/stores': 0.0.60-stage.20261213180041
+      '@mosetta/telemetry': 0.0.16-stage.20261213180041
+    transitivePeerDependencies:
+      - zod
+
+  '@mosetta/di@0.0.59': {}
+
+  '@mosetta/di@0.0.60-stage.20261213180041': {}
+
+  '@mosetta/editor@0.0.122':
+    dependencies:
+      '@mosetta/browser-forge': 0.0.19
+      '@mosetta/content': 0.0.59
+      '@mosetta/core': 0.0.59
+      '@mosetta/di': 0.0.59
+      '@mosetta/identity': 0.0.59
+      '@mosetta/react': 0.0.59
+      '@mosetta/runtime': 0.0.59
+      '@mosetta/server-action': 0.0.59
+      '@mosetta/settings': 0.0.59
+      '@mosetta/stores': 0.0.59
+      '@mosetta/tar': 0.0.59
+      '@mosetta/telemetry': 0.0.13
+      '@mosetta/ui': 0.0.59
+      react: 19.2.0
+      react-dom: 19.2.0(react@19.2.0)
+
+  '@mosetta/framework@0.0.59':
+    dependencies:
+      '@mosetta/react': 0.0.59
+      '@mosetta/ui': 0.0.59
+      react: 19.2.0
+
+  '@mosetta/github@0.0.10-stage.20261213180041':
+    dependencies:
+      '@mosetta/core': 0.0.60-stage.20261213180041
+
+  '@mosetta/host-platform@0.0.21-stage.20261213180041(zod@3.25.76)':
+    dependencies:
+      '@mosetta/browser-forge': 0.0.20-stage.20261213180041
+      '@mosetta/build': 0.0.60-stage.20261213180041
+      '@mosetta/content': 0.0.60-stage.20261213180041
+      '@mosetta/core': 0.0.60-stage.20261213180041
+      '@mosetta/github': 0.0.10-stage.20261213180041
+      '@mosetta/identity': 0.0.60-stage.20261213180041
+      '@mosetta/models': 0.0.11-stage.20261213180041(zod@3.25.76)
+      '@mosetta/scaffold': 0.0.14-stage.20261213180041
+      '@mosetta/server': 0.0.60-stage.20261213180041
+      '@mosetta/server-action': 0.0.60-stage.20261213180041
+      '@mosetta/settings': 0.0.60-stage.20261213180041
+      '@mosetta/stores': 0.0.60-stage.20261213180041
+      '@mosetta/tar': 0.0.60-stage.20261213180041
+      '@mosetta/telemetry': 0.0.16-stage.20261213180041
+      '@mosetta/tenancy': 0.0.60-stage.20261213180041
+      '@mosetta/web-scout': 0.0.10-stage.20261213180041
+    transitivePeerDependencies:
+      - zod
+
+  '@mosetta/i18n-kit@0.0.18':
+    dependencies:
+      '@mosetta/content': 0.0.59
+      '@mosetta/core': 0.0.59
+      '@mosetta/react': 0.0.59
+      '@mosetta/settings': 0.0.59
+      '@mosetta/ui': 0.0.59
+      react: 19.2.0
+
+  '@mosetta/identity@0.0.59':
+    dependencies:
+      '@mosetta/core': 0.0.59
+      jose: 6.2.18
+      oauth4webapi: 3.8.9
+
+  '@mosetta/identity@0.0.60-stage.20261213180041':
+    dependencies:
+      '@mosetta/core': 0.0.60-stage.20261213180041
+      jose: 6.2.18
+      oauth4webapi: 3.8.9
+
+  '@mosetta/models@0.0.11-stage.20261213180041(zod@3.25.76)':
+    dependencies:
+      '@ai-sdk/anthropic': 4.0.108(zod@3.25.76)
+      '@ai-sdk/openai': 4.0.123(zod@3.25.76)
+      '@mosetta/core': 0.0.60-stage.20261213180041
+      '@openrouter/ai-sdk-provider': 3.1.0(ai@7.0.184(zod@3.25.76))(zod@3.25.76)
+      ai: 7.0.184(zod@3.25.76)
+    transitivePeerDependencies:
+      - zod
+
+  '@mosetta/react@0.0.59':
+    dependencies:
+      '@mosetta/core': 0.0.59
+      '@mosetta/di': 0.0.59
+      '@mosetta/runtime': 0.0.59
+      '@mosetta/server': 0.0.59
+      '@mosetta/server-action': 0.0.59
+      '@mosetta/telemetry': 0.0.13
+      react: 19.2.0
+      react-dom: 19.2.0(react@19.2.0)
+
+  '@mosetta/router@0.0.59':
+    dependencies:
+      '@mosetta/core': 0.0.59
+
+  '@mosetta/router@0.0.60-stage.20261213180041':
+    dependencies:
+      '@mosetta/core': 0.0.60-stage.20261213180041
+
+  '@mosetta/runtime@0.0.59':
+    dependencies:
+      '@mosetta/core': 0.0.59
+      '@mosetta/di': 0.0.59
+      '@mosetta/telemetry': 0.0.13
+
+  '@mosetta/runtime@0.0.60-stage.20261213180041':
+    dependencies:
+      '@mosetta/core': 0.0.60-stage.20261213180041
+      '@mosetta/di': 0.0.60-stage.20261213180041
+      '@mosetta/telemetry': 0.0.16-stage.20261213180041
+
+  '@mosetta/scaffold@0.0.14-stage.20261213180041':
+    dependencies:
+      '@mosetta/core': 0.0.60-stage.20261213180041
+
+  '@mosetta/server-action@0.0.59':
+    dependencies:
+      '@mosetta/core': 0.0.59
+      '@mosetta/di': 0.0.59
+      '@mosetta/identity': 0.0.59
+      '@mosetta/router': 0.0.59
+      '@mosetta/runtime': 0.0.59
+      '@mosetta/stores': 0.0.59
+      '@mosetta/telemetry': 0.0.13
+      react: 19.2.0
+      zod: 3.25.76
+
+  '@mosetta/server-action@0.0.60-stage.20261213180041':
+    dependencies:
+      '@mosetta/core': 0.0.60-stage.20261213180041
+      '@mosetta/di': 0.0.60-stage.20261213180041
+      '@mosetta/identity': 0.0.60-stage.20261213180041
+      '@mosetta/router': 0.0.60-stage.20261213180041
+      '@mosetta/runtime': 0.0.60-stage.20261213180041
+      '@mosetta/stores': 0.0.60-stage.20261213180041
+      '@mosetta/telemetry': 0.0.16-stage.20261213180041
+      react: 19.2.0
+      zod: 3.25.76
+
+  '@mosetta/server@0.0.59':
+    dependencies:
+      '@mosetta/content': 0.0.59
+      '@mosetta/core': 0.0.59
+      '@mosetta/router': 0.0.59
+      '@mosetta/runtime': 0.0.59
+      '@mosetta/server-action': 0.0.59
+      '@mosetta/settings': 0.0.59
+      '@mosetta/stores': 0.0.59
+      '@mosetta/tar': 0.0.59
+      '@mosetta/telemetry': 0.0.13
+
+  '@mosetta/server@0.0.60-stage.20261213180041':
+    dependencies:
+      '@mosetta/content': 0.0.60-stage.20261213180041
+      '@mosetta/core': 0.0.60-stage.20261213180041
+      '@mosetta/router': 0.0.60-stage.20261213180041
+      '@mosetta/runtime': 0.0.60-stage.20261213180041
+      '@mosetta/server-action': 0.0.60-stage.20261213180041
+      '@mosetta/settings': 0.0.60-stage.20261213180041
+      '@mosetta/stores': 0.0.60-stage.20261213180041
+      '@mosetta/tar': 0.0.60-stage.20261213180041
+      '@mosetta/telemetry': 0.0.16-stage.20261213180041
+
+  '@mosetta/settings@0.0.59':
+    dependencies:
+      '@mosetta/core': 0.0.59
+      zod: 3.25.76
+
+  '@mosetta/settings@0.0.60-stage.20261213180041':
+    dependencies:
+      '@mosetta/core': 0.0.60-stage.20261213180041
+      zod: 3.25.76
+
+  '@mosetta/stores@0.0.59':
+    dependencies:
+      '@mosetta/core': 0.0.59
+
+  '@mosetta/stores@0.0.60-stage.20261213180041':
+    dependencies:
+      '@mosetta/core': 0.0.60-stage.20261213180041
+
+  '@mosetta/tar@0.0.58': {}
+
+  '@mosetta/tar@0.0.59': {}
+
+  '@mosetta/tar@0.0.60-stage.20261213180041': {}
+
+  '@mosetta/telemetry@0.0.13':
+    dependencies:
+      '@jridgewell/trace-mapping': 0.3.31
+      '@mosetta/core': 0.0.58
+
+  '@mosetta/telemetry@0.0.16-stage.20261213180041':
+    dependencies:
+      '@jridgewell/trace-mapping': 0.3.31
+      '@mosetta/core': 0.0.60-stage.20261213180041
+
+  '@mosetta/tenancy@0.0.60-stage.20261213180041':
+    dependencies:
+      '@mosetta/content': 0.0.60-stage.20261213180041
+      '@mosetta/core': 0.0.60-stage.20261213180041
+      '@mosetta/identity': 0.0.60-stage.20261213180041
+      '@mosetta/server-action': 0.0.60-stage.20261213180041
+      '@mosetta/telemetry': 0.0.16-stage.20261213180041
+
+  '@mosetta/ui-kit-react@0.0.15(react-dom@19.2.0(react@19.2.0))':
+    dependencies:
+      '@mosetta/core': 0.0.59
+      '@mosetta/di': 0.0.59
+      '@mosetta/react': 0.0.59
+      '@mosetta/settings': 0.0.59
+      '@mosetta/ui': 0.0.60-stage.20261213203600
+      dockview-react: 7.0.4(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
+      react: 19.2.0
+    transitivePeerDependencies:
+      - react-dom
+
+  '@mosetta/ui@0.0.59':
+    dependencies:
+      '@mosetta/core': 0.0.59
+      '@mosetta/di': 0.0.59
+      react: 19.2.0
+      react-dom: 19.2.0(react@19.2.0)
+
+  '@mosetta/ui@0.0.60-stage.20261213203600':
+    dependencies:
+      '@mosetta/core': 0.0.59
+      '@mosetta/di': 0.0.59
+      '@mosetta/react': 0.0.59
+      '@mosetta/runtime': 0.0.59
+      react: 19.2.0
+      react-dom: 19.2.0(react@19.2.0)
+
+  '@mosetta/web-scout@0.0.10-stage.20261213180041':
+    dependencies:
+      '@mosetta/core': 0.0.60-stage.20261213180041
+
+  '@openrouter/ai-sdk-provider@3.1.0(ai@7.0.184(zod@3.25.76))(zod@3.25.76)':
+    dependencies:
+      ai: 7.0.184(zod@3.25.76)
+      zod: 3.25.76
+
+  '@oxlint/binding-android-arm-eabi@1.95.0':
+    optional: true
+
+  '@oxlint/binding-android-arm64@1.95.0':
+    optional: true
+
+  '@oxlint/binding-darwin-arm64@1.95.0':
+    optional: true
+
+  '@oxlint/binding-darwin-x64@1.95.0':
+    optional: true
+
+  '@oxlint/binding-freebsd-x64@1.95.0':
+    optional: true
+
+  '@oxlint/binding-linux-arm-gnueabihf@1.95.0':
+    optional: true
+
+  '@oxlint/binding-linux-arm-musleabihf@1.95.0':
+    optional: true
+
+  '@oxlint/binding-linux-arm64-gnu@1.95.0':
+    optional: true
+
+  '@oxlint/binding-linux-arm64-musl@1.95.0':
+    optional: true
+
+  '@oxlint/binding-linux-ppc64-gnu@1.95.0':
+    optional: true
+
+  '@oxlint/binding-linux-riscv64-gnu@1.95.0':
+    optional: true
+
+  '@oxlint/binding-linux-riscv64-musl@1.95.0':
+    optional: true
+
+  '@oxlint/binding-linux-s390x-gnu@1.95.0':
+    optional: true
+
+  '@oxlint/binding-linux-x64-gnu@1.95.0':
+    optional: true
+
+  '@oxlint/binding-linux-x64-musl@1.95.0':
+    optional: true
+
+  '@oxlint/binding-openharmony-arm64@1.95.0':
+    optional: true
+
+  '@oxlint/binding-win32-arm64-msvc@1.95.0':
+    optional: true
+
+  '@oxlint/binding-win32-ia32-msvc@1.95.0':
+    optional: true
+
+  '@oxlint/binding-win32-x64-msvc@1.95.0':
+    optional: true
+
+  '@pnpm/crypto.hash@1000.1.1':
+    dependencies:
+      '@pnpm/crypto.polyfill': 1000.1.0
+      '@pnpm/graceful-fs': 1000.0.0
+      ssri: 10.0.5
+
+  '@pnpm/crypto.polyfill@1000.1.0': {}
+
+  '@pnpm/dependency-path@1000.0.9':
+    dependencies:
+      '@pnpm/crypto.hash': 1000.1.1
+      '@pnpm/types': 1000.6.0
+      semver: 7.8.6
+
+  '@pnpm/graceful-fs@1000.0.0':
+    dependencies:
+      graceful-fs: 4.2.12
+
+  '@pnpm/types@1000.6.0': {}
+
+  '@standard-schema/spec@1.1.0': {}
+
+  '@types/node@26.6.10':
+    dependencies:
+      undici-types: 8.9.0
+
+  '@types/react-dom@19.2.3(@types/react@19.2.17)':
+    dependencies:
+      '@types/react': 19.2.17
+
+  '@types/react@19.2.17':
+    dependencies:
+      csstype: 3.2.4
+
+  '@vercel/oidc@3.2.0': {}
+
+  '@workflow/serde@4.1.0': {}
+
+  acorn@8.19.2: {}
+
+  ai@7.0.184(zod@3.25.76):
+    dependencies:
+      '@ai-sdk/gateway': 4.0.157(zod@3.25.76)
+      '@ai-sdk/provider': 4.0.39
+      '@ai-sdk/provider-utils': 5.0.85(zod@3.25.76)
+      zod: 3.25.76
+
+  chokidar@4.0.3:
+    dependencies:
+      readdirp: 4.1.2
+
+  csstype@3.2.4: {}
+
+  dockview-core@7.0.4: {}
+
+  dockview-react@7.0.4(react-dom@19.2.0(react@19.2.0))(react@19.2.0):
+    dependencies:
+      dockview: 7.0.4
+      react: 19.2.0
+      react-dom: 19.2.0(react@19.2.0)
+
+  dockview@7.0.4:
+    dependencies:
+      dockview-core: 7.0.4
+
+  esbuild@0.24.2:
+    optionalDependencies:
+      '@esbuild/aix-ppc64': 0.24.2
+      '@esbuild/android-arm': 0.24.2
+      '@esbuild/android-arm64': 0.24.2
+      '@esbuild/android-x64': 0.24.2
+      '@esbuild/darwin-arm64': 0.24.2
+      '@esbuild/darwin-x64': 0.24.2
+      '@esbuild/freebsd-arm64': 0.24.2
+      '@esbuild/freebsd-x64': 0.24.2
+      '@esbuild/linux-arm': 0.24.2
+      '@esbuild/linux-arm64': 0.24.2
+      '@esbuild/linux-ia32': 0.24.2
+      '@esbuild/linux-loong64': 0.24.2
+      '@esbuild/linux-mips64el': 0.24.2
+      '@esbuild/linux-ppc64': 0.24.2
+      '@esbuild/linux-riscv64': 0.24.2
+      '@esbuild/linux-s390x': 0.24.2
+      '@esbuild/linux-x64': 0.24.2
+      '@esbuild/netbsd-arm64': 0.24.2
+      '@esbuild/netbsd-x64': 0.24.2
+      '@esbuild/openbsd-arm64': 0.24.2
+      '@esbuild/openbsd-x64': 0.24.2
+      '@esbuild/sunos-x64': 0.24.2
+      '@esbuild/win32-arm64': 0.24.2
+      '@esbuild/win32-ia32': 0.24.2
+      '@esbuild/win32-x64': 0.24.2
+
+  eventsource-parser@3.1.1: {}
+
+  fast-sha256@1.3.0: {}
+
+  graceful-fs@4.2.12: {}
+
+  jose@6.2.18: {}
+
+  json-schema@0.4.0: {}
+
+  minipass@7.1.3: {}
+
+  nanoid@3.3.20: {}
+
+  oauth4webapi@3.8.9: {}
+
+  oxlint@1.95.0:
+    optionalDependencies:
+      '@oxlint/binding-android-arm-eabi': 1.95.0
+      '@oxlint/binding-android-arm64': 1.95.0
+      '@oxlint/binding-darwin-arm64': 1.95.0
+      '@oxlint/binding-darwin-x64': 1.95.0
+      '@oxlint/binding-freebsd-x64': 1.95.0
+      '@oxlint/binding-linux-arm-gnueabihf': 1.95.0
+      '@oxlint/binding-linux-arm-musleabihf': 1.95.0
+      '@oxlint/binding-linux-arm64-gnu': 1.95.0
+      '@oxlint/binding-linux-arm64-musl': 1.95.0
+      '@oxlint/binding-linux-ppc64-gnu': 1.95.0
+      '@oxlint/binding-linux-riscv64-gnu': 1.95.0
+      '@oxlint/binding-linux-riscv64-musl': 1.95.0
+      '@oxlint/binding-linux-s390x-gnu': 1.95.0
+      '@oxlint/binding-linux-x64-gnu': 1.95.0
+      '@oxlint/binding-linux-x64-musl': 1.95.0
+      '@oxlint/binding-openharmony-arm64': 1.95.0
+      '@oxlint/binding-win32-arm64-msvc': 1.95.0
+      '@oxlint/binding-win32-ia32-msvc': 1.95.0
+      '@oxlint/binding-win32-x64-msvc': 1.95.0
+
+  picocolors@1.1.1: {}
+
+  postcss-value-parser@4.2.0: {}
+
+  postcss@8.5.35:
+    dependencies:
+      nanoid: 3.3.20
+      picocolors: 1.1.1
+      source-map-js: 1.3.0
+
+  react-dom@19.2.0(react@19.2.0):
+    dependencies:
+      react: 19.2.0
+      scheduler: 0.27.0
+
+  react@19.2.0: {}
+
+  readdirp@4.1.2: {}
+
+  resolve.exports@2.0.4: {}
+
+  scheduler@0.27.0: {}
+
+  semver@7.8.6: {}
+
+  source-map-js@1.3.0: {}
+
+  ssri@10.0.5:
+    dependencies:
+      minipass: 7.1.3
+
+  typescript@5.9.3: {}
+
+  undici-types@8.9.0: {}
+
+  yaml@2.9.1: {}
+
+  zod@3.25.76: {}

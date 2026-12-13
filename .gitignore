@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.mosetta/
+coverage/
+*.tsbuildinfo
+*.tgz
