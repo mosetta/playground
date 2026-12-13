@@ -23,8 +23,8 @@ importers:
         specifier: 0.0.59
         version: 0.0.59
       '@mosetta/i18n-kit':
-        specifier: 0.0.18
-        version: 0.0.18
+        specifier: 0.0.19
+        version: 0.0.19
       '@mosetta/react':
         specifier: 0.0.59
         version: 0.0.59
@@ -305,8 +305,8 @@ packages:
   '@mosetta/host-platform@0.0.21-stage.20261213180041':
     resolution: {integrity: sha512-2DOPXM7JG7P7cMkqK48YkY4hVyeVDwX5Qr5V6cn+skOQld4QrTtrgOlrFP0wCdt+P4nusy8EgdnjDwe29RGwIA==}
 
-  '@mosetta/i18n-kit@0.0.18':
-    resolution: {integrity: sha512-GpcKFYXVWlNtAdBLdJibRHnen+cf+wnxrcylRBgQZzvfU6Wbabinu1hQ+5to5QMrPJ4bk287Xj/ugfqU1p2lkg==}
+  '@mosetta/i18n-kit@0.0.19':
+    resolution: {integrity: sha512-Q6DPpFI4Ro4wW5Ha3GDvtAgHdUTBQOOZHnQErv2syi7JVhUWlYejQzRwQ9RkNBG4hMxHYmr+zCKAcRqbF1WyCg==}
 
   '@mosetta/identity@0.0.59':
     resolution: {integrity: sha512-f5/TV7xPDBpoMex7eUMQgD2JnGPIjRWOhrEEfOaWwkgi//kJyeQrMLG3bnyo2GvgQ7zxBNa8BJKIYiEPELld2w==}
@@ -952,7 +952,7 @@ snapshots:
     transitivePeerDependencies:
       - zod
 
-  '@mosetta/i18n-kit@0.0.18':
+  '@mosetta/i18n-kit@0.0.19':
     dependencies:
       '@mosetta/content': 0.0.59
       '@mosetta/core': 0.0.59

@@ -85,7 +85,7 @@
       },
       {
         "id": "lay-languages",
-        "reference": "@mosetta/i18n-kit@0.0.18/languages",
+        "reference": "@mosetta/i18n-kit@0.0.19/languages",
         "settings": {
           "names": "english",
           "separator": ", "

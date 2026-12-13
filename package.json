@@ -16,7 +16,7 @@
     "@mosetta/blog-kit": "0.0.13",
     "@mosetta/editor": "0.0.122",
     "@mosetta/framework": "0.0.59",
-    "@mosetta/i18n-kit": "0.0.18",
+    "@mosetta/i18n-kit": "0.0.19",
     "@mosetta/react": "0.0.59",
     "@mosetta/ui-kit-react": "0.0.15",
     "react": "19.2.0",
